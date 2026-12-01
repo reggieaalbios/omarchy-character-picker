@@ -3,6 +3,8 @@
 An emoji-style overlay for finding, inserting, and copying Unicode characters.
 It follows the active Omarchy menu theme and works with the stock Omarchy shell.
 
+![Character Picker showing Unicode arrow search results](preview.png)
+
 ## Install
 
 From a running Omarchy session:
