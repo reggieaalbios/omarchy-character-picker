@@ -43,7 +43,7 @@ Item {
 
   property int cellWidth: Math.max(Style.space(44), Style.font.display + Style.spacing.md)
   property int cellHeight: Math.max(Style.space(44), Style.font.display + Style.spacing.md)
-  property int columns: Math.max(1, Math.floor(resultGrid.width / cellWidth))
+  readonly property int columns: Math.max(1, Math.floor(gridArea.width / cellWidth))
 
   function open(payloadJson) {
     root.opened = true
@@ -230,12 +230,15 @@ Item {
         }
 
         Item {
+          id: gridArea
           width: parent.width
           height: parent.height - root.headerHeight - root.contentSpacing
 
           GridView {
             id: resultGrid
-            anchors.fill: parent
+            anchors.horizontalCenter: parent.horizontalCenter
+            width: Math.min(parent.width, root.columns * root.cellWidth)
+            height: parent.height
             model: root.results
             clip: true
             cellWidth: root.cellWidth

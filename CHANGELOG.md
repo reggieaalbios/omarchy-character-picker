@@ -2,10 +2,8 @@
 
 ## Unreleased
 
-Record user-facing changes here. At release, move them into a dated version
-entry and create an annotated `vX.Y.Z` tag matching `manifest.json`. Use patch
-versions for fixes, minor versions for compatible additions, and major
-versions for breaking changes.
+- Centered the character grid within the picker while keeping keyboard
+  navigation aligned with the displayed columns.
 
 ## v1.0.0 (2026-12-01)
 
