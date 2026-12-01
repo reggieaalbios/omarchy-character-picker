@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "nica.character-picker",
+  "name": "Character Picker",
+  "version": "1.0.0",
+  "author": "Nica",
+  "license": "MIT",
+  "description": "Search, insert, and copy Unicode characters",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "CharacterPicker.qml"
+  }
+}
